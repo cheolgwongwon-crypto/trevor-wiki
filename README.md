@@ -9,20 +9,32 @@
 
 🌐 **바로 보기 (GitHub Pages)**: <https://cheolgwongwon-crypto.github.io/trevor-wiki/>
 
-## 🎬 트래버 3D 일상 애니메이션 (20초)
+## 🎬 영상 갤러리
 
-[![트래버 3D 일상 미리보기](media/trevor-3d-daily-v2-preview.png)](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/trevor-3d-daily-v2.mp4)
+| 🎞️ **트래버 3D 일상 v2** (20초) | 🌳 **모여봐요 피클의 숲 DS** 공식 트레일러 (60초) |
+|---|---|
+| [![트래버 3D 일상 미리보기](media/trevor-3d-daily-v2-preview.png)](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/trevor-3d-daily-v2.mp4) | [![모여봐요 피클의 숲 DS 트레일러 썸네일](media/pickle-forest-ds-thumbnail.png)](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/pickle-forest-ds-trailer-16x9.mp4) |
+| ▶️ [trevor-3d-daily-v2.mp4](media/trevor-3d-daily-v2.mp4) · [Pages 라이브](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/trevor-3d-daily-v2.mp4) | ▶️ [pickle-forest-ds-trailer-16x9.mp4](media/pickle-forest-ds-trailer-16x9.mp4) · [Pages 라이브](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/pickle-forest-ds-trailer-16x9.mp4) |
+| 1280×720 · 30fps · H.264 + AAC(BGM) | 1920×1080 · 30fps · H.264 + AAC |
+| **100% 순수 Python SDF 레이마칭 — AI 영상 생성 0%** | 닌텐도 Direct 스타일 자막 · 《TrevorJohab Town》 픽셀 폰트 |
 
-▶️ **영상 보기**: [trevor-3d-daily-v2.mp4](media/trevor-3d-daily-v2.mp4) · [Pages 라이브 링크](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/trevor-3d-daily-v2.mp4)
+### 🎞️ 트래버 3D 일상 v2 (20초)
 
 - **100% 순수 Python SDF 레이마칭** (numpy + Pillow + ffmpeg) — **AI 영상 생성 0%**.
   거리 함수(SDF) 여러 개를 `smin`으로 합치고 레이마칭으로 600프레임을 한 장 한 장 직접 계산해 렌더링했습니다.
-- 1280×720 · 30fps · 20초 · H.264 + AAC(BGM) · 4막 구성
+- 4막 구성
   1. **1막** · 민트 ㅌ 트래버 코딩 시작!
   2. **2막** · DSi & 금붕어 -2어 구경 중...
   3. **3막** · BUILD OK! 황금 로고 번쩍!
   4. **4막** · 오늘도 조합 완료! 안녕~
 - 자막은 《TrevorJohab Town》 픽셀 폰트로 직접 그렸고, 렌더 스크립트는 [`media/render_trevor_3d_v2.py`](media/render_trevor_3d_v2.py)에 있습니다.
+
+### 🌳 모여봐요 피클의 숲 DS 공식 트레일러 (60초)
+
+- 닌텐도 DSi 홈브루 《모여봐요 피클의 숲 DS》 **v1.1.1** 공식 트레일러 — 닌텐도 Direct 스타일 구성.
+- 도입 카드 + 10개 씬: 도착(노란 막차) → 3D 마을(곡면 지평선 롤링 로그 3D) → 14자음 피클 친구들(연못 낚시 · `-2어` · 황금 420 붕어) → 밤과 420 등대 → 별빛 축제(제1~5장) → 420 등대 너머 비밀 섬(제6~8장 확장팩) → 420 아일랜드 → 15번째 전설 피클 'ㅃ 빠밤' 각성 → TRUE ENDING → 피클 도감 15/15.
+- 순수 C99 + **4KB 조합형(Johab) 한글 엔진**, 화이트 DSi 홈브루.
+- 원본 게임 저장소: [pickle-forest-ds](https://github.com/cheolgwongwon-crypto/pickle-forest-ds)
 
 ## 📖 파일 구성
 
@@ -32,6 +44,8 @@
 | `media/trevor-3d-daily-v2.mp4` | 트래버 3D 일상 20초 애니메이션 (1280×720 · 30fps) |
 | `media/trevor-3d-daily-v2-preview.png` | 위 영상 미리보기 이미지 (480×270) |
 | `media/render_trevor_3d_v2.py` | 위 영상 렌더 스크립트 (순수 Python SDF 레이마칭) |
+| `media/pickle-forest-ds-trailer-16x9.mp4` | 모여봐요 피클의 숲 DS 공식 트레일러 60초 (1920×1080 · 30fps) |
+| `media/pickle-forest-ds-thumbnail.png` | 위 트레일러 썸네일 (1280×720) |
 | `README.md` | 이 안내문 |
 
 `index.html` 하나만 받아서 브라우저로 열어도 인터넷 없이 그대로 동작합니다.
@@ -72,6 +86,7 @@
 - [trevor-beat-ds](https://github.com/cheolgwongwon-crypto/trevor-beat-ds)
 - [eunwoo-os-ds](https://github.com/cheolgwongwon-crypto/eunwoo-os-ds) · [eunwoo-os-x86](https://github.com/cheolgwongwon-crypto/eunwoo-os-x86)
 - [trevor-johab-font](https://github.com/cheolgwongwon-crypto/trevor-johab-font)
+- [pickle-forest-ds](https://github.com/cheolgwongwon-crypto/pickle-forest-ds) — 모여봐요 피클의 숲 DS
 - [trevor-wiki-ds](https://github.com/cheolgwongwon-crypto/trevor-wiki-ds) — 이 위키를 닌텐도 DSi 앱으로 옮긴 판
 - [trevor-ds-arcade](https://github.com/cheolgwongwon-crypto/trevor-ds-arcade) — WebAssembly 웹 아케이드
 
