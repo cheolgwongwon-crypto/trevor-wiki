@@ -3,13 +3,35 @@
 **권은우(권팝) × 트래버**가 만든 '트래버 시리즈'와 그 주변 이야기를 담은
 **오프라인 단일 HTML 멀티 문서 위키**입니다. (나무위키 `#00a495` 감성)
 
+> 🧑‍💻 **12살 개발자 권팝(권은우)** × 🤖 AI 어시스턴트 트래버 —
+> 닌텐도 DS / DSi · PSP 홈브루 게임, 자작 운영체제(EUNWOO-OS), 조합형 한글 폰트(TrevorJohab),
+> PyPI 패키지(`typo-typer`)까지 직접 만드는 12살 개발자의 위키입니다.
+
 🌐 **바로 보기 (GitHub Pages)**: <https://cheolgwongwon-crypto.github.io/trevor-wiki/>
 
-## 파일 구성
+## 🎬 트래버 3D 일상 애니메이션 (20초)
+
+[![트래버 3D 일상 미리보기](media/trevor-3d-daily-v2-preview.png)](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/trevor-3d-daily-v2.mp4)
+
+▶️ **영상 보기**: [trevor-3d-daily-v2.mp4](media/trevor-3d-daily-v2.mp4) · [Pages 라이브 링크](https://cheolgwongwon-crypto.github.io/trevor-wiki/media/trevor-3d-daily-v2.mp4)
+
+- **100% 순수 Python SDF 레이마칭** (numpy + Pillow + ffmpeg) — **AI 영상 생성 0%**.
+  거리 함수(SDF) 여러 개를 `smin`으로 합치고 레이마칭으로 600프레임을 한 장 한 장 직접 계산해 렌더링했습니다.
+- 1280×720 · 30fps · 20초 · H.264 + AAC(BGM) · 4막 구성
+  1. **1막** · 민트 ㅌ 트래버 코딩 시작!
+  2. **2막** · DSi & 금붕어 -2어 구경 중...
+  3. **3막** · BUILD OK! 황금 로고 번쩍!
+  4. **4막** · 오늘도 조합 완료! 안녕~
+- 자막은 《TrevorJohab Town》 픽셀 폰트로 직접 그렸고, 렌더 스크립트는 [`media/render_trevor_3d_v2.py`](media/render_trevor_3d_v2.py)에 있습니다.
+
+## 📖 파일 구성
 
 | 파일 | 설명 |
 |---|---|
 | `index.html` | 위키 본체 — 4.18 MiB 단일 HTML (14문서 · 231각주 · 58장 이미지 · 《TrevorJohab Town》 픽셀 폰트 base64 내장) |
+| `media/trevor-3d-daily-v2.mp4` | 트래버 3D 일상 20초 애니메이션 (1280×720 · 30fps) |
+| `media/trevor-3d-daily-v2-preview.png` | 위 영상 미리보기 이미지 (480×270) |
+| `media/render_trevor_3d_v2.py` | 위 영상 렌더 스크립트 (순수 Python SDF 레이마칭) |
 | `README.md` | 이 안내문 |
 
 `index.html` 하나만 받아서 브라우저로 열어도 인터넷 없이 그대로 동작합니다.
@@ -30,7 +52,7 @@
 | **TREVOR TOWN DS** | 14자음 피클들의 자율 도시 건설 게임 (v1.0.0 → v1.1.0) |
 | **조합(Johab) 엔진 & TTF** | 4KB 조합형 한글 11,172자 엔진 + 픽셀 TTF 《TrevorJohab》 |
 | **-2어** | 어항 속 공식 마스코트 |
-| **권팝(권은우)** | 개발자 프로필 · 연표 |
+| **권팝(권은우)** | 12살 개발자 프로필 · 연표 |
 | **트래버** | AI 어시스턴트 트래버 |
 | **닌텐도 DS 게임 퀄리티가 높은 이유** | 여담 · 6가지 |
 
