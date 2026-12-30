@@ -40,7 +40,7 @@
 
 | 파일 | 설명 |
 |---|---|
-| `index.html` | 위키 본체 — 4.18 MiB 단일 HTML (14문서 · 231각주 · 58장 이미지 · 《TrevorJohab Town》 픽셀 폰트 base64 내장) |
+| `index.html` | 위키 본체 — 4.66 MiB 단일 HTML (15문서 · 250각주 · 72장 이미지 · 《TrevorJohab Town》 픽셀 폰트 base64 내장) |
 | `media/trevor-3d-daily-v2.mp4` | 트래버 3D 일상 20초 애니메이션 (1280×720 · 30fps) |
 | `media/trevor-3d-daily-v2-preview.png` | 위 영상 미리보기 이미지 (480×270) |
 | `media/render_trevor_3d_v2.py` | 위 영상 렌더 스크립트 (순수 Python SDF 레이마칭) |
@@ -51,7 +51,7 @@
 `index.html` 하나만 받아서 브라우저로 열어도 인터넷 없이 그대로 동작합니다.
 헤더의 **🔤 기본** 버튼으로 내장 픽셀 폰트(《TrevorJohab Town》) ↔ 시스템 폰트를 오갈 수 있습니다.
 
-## 담긴 문서 (14편)
+## 담긴 문서 (15편)
 
 | 문서 | 한 줄 소개 |
 |---|---|
@@ -64,6 +64,7 @@
 | **OMEK** | OMEK DS — 15×15 오목 게임 (v1.0.0 → v1.1.1) |
 | **BUG CSI DS** | 앱 심사(페이퍼플리즈식) 시뮬레이션 게임 |
 | **TREVOR TOWN DS** | 14자음 피클들의 자율 도시 건설 게임 (v1.0.0 → v1.1.0) |
+| **모여봐요 피클의 숲 DS** | 놀동숲식 곡면 지평선 롤링 로그 3D 마을 이야기 — 확장팩 「420 등대 너머의 비밀 섬」 (v1.0.0 → v1.1.1) |
 | **조합(Johab) 엔진 & TTF** | 4KB 조합형 한글 11,172자 엔진 + 픽셀 TTF 《TrevorJohab》 |
 | **-2어** | 어항 속 공식 마스코트 |
 | **권팝(권은우)** | 12살 개발자 프로필 · 연표 |
@@ -74,7 +75,7 @@
 
 - 나무위키 스타일 문서 UI — 라이트/다크 테마, 목차, 각주 팝업, 하이퍼링크 히스토리, 취소선, 검색, 이미지 확대
 - 《TrevorJohab Town》 픽셀 폰트를 `@font-face`(base64)로 내장
-- 실제 DSi 실기 사진·프리뷰 스크린샷 58장 내장
+- 실제 DSi 실기 사진·프리뷰 스크린샷 72장 내장
 - 단일 파일 오프라인 동작 (외부 요청 0개)
 
 ## 관련 GitHub 저장소
@@ -87,6 +88,7 @@
 - [eunwoo-os-ds](https://github.com/cheolgwongwon-crypto/eunwoo-os-ds) · [eunwoo-os-x86](https://github.com/cheolgwongwon-crypto/eunwoo-os-x86)
 - [trevor-johab-font](https://github.com/cheolgwongwon-crypto/trevor-johab-font)
 - [pickle-forest-ds](https://github.com/cheolgwongwon-crypto/pickle-forest-ds) — 모여봐요 피클의 숲 DS
+- [pickle-forest-py](https://github.com/cheolgwongwon-crypto/pickle-forest-py) — 피클의 숲 파이썬 ctypes + tkinter 팩 (v1.0.1)
 - [trevor-wiki-ds](https://github.com/cheolgwongwon-crypto/trevor-wiki-ds) — 이 위키를 닌텐도 DSi 앱으로 옮긴 판
 - [trevor-ds-arcade](https://github.com/cheolgwongwon-crypto/trevor-ds-arcade) — WebAssembly 웹 아케이드
 
